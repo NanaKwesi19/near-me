@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NearMe – Find Services Near You</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+  <span class="logo-text">
+    <i class="fa fa-location-dot logo-icon"></i>Near<span class="logo-accent">Me</span>
+  </span>
+</a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-auth" id="navAuth">
+        <a href="login.html" class="btn-login">Login</a>
+        <a href="register.html" class="btn-register">Sign Up</a>
+      </div>
+      <div class="nav-user hidden" id="navUser">
+        <span class="nav-username"><i class="fa fa-circle-user"></i> <span id="navUserName"></span></span>
+        <button class="btn-logout" id="logoutBtn">Logout</button>
+      </div>
+      <a href="add-business.html" class="btn-add-business">Add Business</a>
+
+      <!-- Hamburger Menu (mobile) -->
+      <button class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Find Services<br />Near You</h1>
+      <p>Discover trusted local services  easily</p>
+      <div class="search-bar">
+        <input type="text" id="heroServiceInput" class="search-input" placeholder="What service do you need?" />
+        <div class="location-select-wrapper">
+         <select class="location-select" id="heroLocationSelect">
+  <option value="" disabled selected>Location</option>
+  <option value="Kotei">Kotei</option>
+  <option value="Ayeduase">Ayeduase</option>
+  <option value="Afrifa">Afrifa</option>
+  <option value="Campus">Campus</option>
+</select>
+          <i class="fa fa-chevron-down select-icon"></i>
+        </div>
+        <button class="btn-search" id="heroSearchBtn">Search</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES STRIP ===== -->
+  <section class="features-strip">
+    <div class="features-container">
+      <div class="feature-card">
+        <div class="feature-icon verified">
+          <i class="fa fa-shield-halved"></i>
+        </div>
+        <div class="feature-text">
+          <h3>Verified Providers</h3>
+          <p>Find only reliable and trusted professionals.</p>
+        </div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon search">
+          <i class="fa fa-magnifying-glass"></i>
+        </div>
+        <div class="feature-text">
+          <h3>Quick &amp; Easy Search</h3>
+          <p>Locate services near you with ease.</p>
+        </div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon business">
+          <i class="fa fa-store"></i>
+        </div>
+        <div class="feature-text">
+          <h3>Add Your Business</h3>
+          <p>Get connected with customers near you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== POPULAR SERVICES ===== -->
+  <section class="popular-services">
+    <div class="section-container">
+      <h2 class="section-title">Popular Services</h2>
+      <div class="services-grid">
+        <a href="results.html?category=salons" class="service-card">
+          <div class="service-image">
+            <img src="images/salon.jpg" alt="Salon" />
+          </div>
+          <div class="service-label">Salon</div>
+        </a>
+        <a href="results.html?category=laundry" class="service-card">
+          <div class="service-image">
+            <img src="images/laundry.jpg" alt="Laundry" />
+          </div>
+          <div class="service-label">Laundry</div>
+        </a>
+        <a href="results.html?category=repairs" class="service-card">
+          <div class="service-image">
+            <img src="images/repairs.jpg" alt="Repairs" />
+          </div>
+          <div class="service-label">Repairs</div>
+        </a>
+        <a href="results.html?category=pharmacy" class="service-card">
+          <div class="service-image">
+            <img src="images/pharmacy.jpg" alt="Pharmacy" />
+          </div>
+          <div class="service-label">Pharmacy</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA SECTION ===== -->
+<section class="cta-section">
+  <div class="cta-container" id="ctaContainer">
+
+    <!-- Shown when logged OUT -->
+    <div id="ctaLoggedOut">
+      <h2>GET STARTED TODAY!</h2>
+      <p>Join now and find local best services in your area</p>
+      <a href="register.html" class="btn-signup">Sign Up Now</a>
+    </div>
+
+    <!-- Shown when logged IN -->
+<div id="ctaLoggedIn" class="hidden" style="text-align: center;">
+  <h2 style="color: #fff;">Welcome , <span id="ctaUserName"></span>! 👋</h2>
+  <p style="color: rgba(255,255,255,0.80); margin-bottom: 32px;">What service are you looking for today?</p>
+  <a href="services.html" class="btn-signup">Browse Services</a>
+</div>
+
+  </div>
+</section>
+
+  <script src="main.js"></script>
+</body>
+<!-- pexels -->
+</html>

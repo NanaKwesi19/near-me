@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NearMe – Add Business</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+  <span class="logo-text">
+    <i class="fa fa-location-dot logo-icon"></i>Near<span class="logo-accent">Me</span>
+  </span>
+</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-auth" id="navAuth">
+        <a href="login.html" class="btn-login">Login</a>
+        <a href="register.html" class="btn-register">Sign Up</a>
+      </div>
+      <div class="nav-user hidden" id="navUser">
+        <span class="nav-username"><i class="fa fa-circle-user"></i> <span id="navUserName"></span></span>
+        <button class="btn-logout" id="logoutBtn">Logout</button>
+      </div>
+      <a href="add-business.html" class="btn-add-business">Add Business</a>
+
+      <!-- Hamburger Menu (mobile) -->
+      <button class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- ===== ADD BUSINESS SECTION ===== -->
+  <section class="add-business-section">
+    <div class="add-business-card">
+
+      <h2 class="auth-card-title">Add Your Business</h2>
+
+      <!-- Photo Upload -->
+      <div class="photo-upload-wrapper">
+        <div class="photo-preview" id="photoPreview">
+          <i class="fa fa-camera"></i>
+        </div>
+        <label for="shopPhoto" class="btn-upload-photo">
+          <i class="fa fa-plus"></i> Upload Photo of Shop
+        </label>
+        <input type="file" id="shopPhoto" accept="image/*" hidden />
+      </div>
+
+      <!-- Business Form -->
+      <form class="business-form" id="businessForm">
+
+        <div class="form-group">
+          <label for="businessName">Business Name</label>
+          <input type="text" id="businessName" name="businessName" placeholder="e.g. City Glow Salon" />
+        </div>
+
+        <!-- SERVICE TYPE DROPDOWN -->
+        <div class="form-group">
+          <label for="serviceType">Service Type</label>
+          <select id="serviceType" name="serviceType">
+            <option value="" disabled selected>Select a service type</option>
+            <option value="salon">Salon</option>
+            <option value="laundry">Laundry</option>
+            <option value="repairs">Repairs</option>
+            <option value="pharmacy">Pharmacy</option>
+            <option value="barbershop">Barbershop</option>
+          </select>
+        </div>
+
+        <!-- LOCATION DROPDOWN -->
+     <div class="form-group">
+  <label for="locationCity">Location</label>
+  <select id="locationCity" name="locationCity">
+    <option value="" disabled selected>Select location</option>
+    <option value="Kotei">Kotei</option>
+  <option value="Ayeduase">Ayeduase</option>
+  <option value="Afrifa">Afrifa</option>
+  <option value="Campus">Campus</option>
+  </select>
+</div>
+<div class="form-group">
+  <label for="locationArea">Detailed location <span style="color: var(--text-muted); font-weight: 400;">(Optional)</span></label>
+  <input type="text" id="locationArea" name="locationArea" placeholder="e.g. Behind The Park" />
+</div>
+
+<!-- <div class="form-group">
+  <label for="locationArea">Detailed location</label>
+  <input type="text" id="locationArea" name="locationArea" placeholder="e.g. Adjacent Manchester Hostel" />
+</div> -->
+
+        <div class="form-group">
+          <label for="workingHours">Working Hours</label>
+          <input type="text" id="workingHours" name="workingHours" placeholder="e.g. Mon - Sat: 8am - 6pm" />
+        </div>
+
+        <div class="form-group">
+          <label for="phoneNumber">Phone Number</label>
+          <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="e.g. +233 24 000 0000" />
+        </div>
+
+        <div class="form-submit">
+          <button type="submit" class="btn-submit">Submit</button>
+        </div>
+
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer-strip"></footer>
+  <script src="main.js"></script>
+</body>
+</html>

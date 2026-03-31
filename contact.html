@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NearMe – Contact</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+  <span class="logo-text">
+    <i class="fa fa-location-dot logo-icon"></i>Near<span class="logo-accent">Me</span>
+  </span>
+</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+      <div class="nav-auth" id="navAuth">
+        <a href="login.html" class="btn-login">Login</a>
+        <a href="register.html" class="btn-register">Sign Up</a>
+      </div>
+      <div class="nav-user hidden" id="navUser">
+        <span class="nav-username"><i class="fa fa-circle-user"></i> <span id="navUserName"></span></span>
+        <button class="btn-logout" id="logoutBtn">Logout</button>
+      </div>
+      <a href="add-business.html" class="btn-add-business">Add Business</a>
+
+      <!-- Hamburger Menu (mobile) -->
+      <button class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- ===== CONTACT HERO ===== -->
+  <section class="contact-hero">
+    <div class="contact-hero-content">
+      <h1>Contact Us</h1>
+      <p>We're here to help. Get in touch with us <br/>for any inquiries or support.</p>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT BODY ===== -->
+  <section class="contact-body">
+    <div class="contact-container">
+      <div class="contact-left">
+        <h2>Get In Touch</h2>
+        <a href="tel:+233509316609" class="contact-option">
+  <div class="contact-option-icon call">
+    <i class="fa fa-phone"></i>
+  </div>
+  <span>+233 50 931 6609</span>
+</a>
+
+<a href="mailto:nearme@gmail.com" class="contact-option">
+  <div class="contact-option-icon email">
+    <i class="fa fa-envelope"></i>
+  </div>
+  <span>nearme@gmail.com</span>
+</a>
+      </div>
+      <div class="contact-right">
+        <h2>Send Us a Message</h2>
+        <form class="contact-form" id="contactForm" action="mailto:nearme@gmail.com" method="POST" enctype="text/plain">
+          <div class="form-group">
+            <input type="text" id="contactName" placeholder="Your Name" />
+          </div>
+          <div class="form-group">
+            <input type="email" id="contactEmail" placeholder="Your Email" />
+          </div>
+          <div class="form-group">
+            <input type="text" id="contactSubject" placeholder="Subject" />
+          </div>
+          <div class="form-group">
+            <textarea id="contactMessage" placeholder="Message" rows="5"></textarea>
+          </div>
+          <div class="form-submit">
+            <button type="submit" class="btn-send-message">Send Message</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>

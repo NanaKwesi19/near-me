@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NearMe – Register</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="nav-container">
+     <a href="index.html" class="nav-logo">
+  <span class="logo-text">
+    <i class="fa fa-location-dot logo-icon"></i>Near<span class="logo-accent">Me</span>
+  </span>
+</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-auth" id="navAuth">
+        <a href="login.html" class="btn-login">Login</a>
+        <a href="register.html" class="btn-register active">Sign Up</a>
+      </div>
+      <div class="nav-user hidden" id="navUser">
+        <span class="nav-username"><i class="fa fa-circle-user"></i> <span id="navUserName"></span></span>
+        <button class="btn-logout" id="logoutBtn">Logout</button>
+      </div>
+     <a href="add-business.html" class="btn-add-business">Add Business</a>
+
+      <!-- Hamburger Menu (mobile) -->
+      <button class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </header>
+
+
+ <!-- ===== REGISTER SECTION ===== -->
+<section class="auth-section">
+  <div class="auth-hero"></div>
+  <div class="auth-card">
+
+    <!-- Logo at top of card -->
+    <!-- <div class="auth-card-logo">
+      <i class="fa fa-location-dot"></i>Near<span>Me</span>
+    </div> -->
+
+    <h2 class="auth-card-title">Create Account</h2>
+    <p class="auth-card-subtitle">Join NearMe and discover local services</p>
+
+    <form class="auth-form" id="registerForm">
+
+      <div class="form-group">
+    <label for="registerName">Full Name</label>
+<div class="input-icon-wrapper">
+  <i class="fa fa-user input-icon"></i>
+  <input type="text" id="registerName" placeholder="Enter your full name" />
+</div>
+
+      <div class="form-group">
+        <label for="registerEmail">Email Address</label>
+        <div class="input-icon-wrapper">
+          <i class="fa fa-envelope input-icon"></i>
+          <input type="email" id="registerEmail" placeholder="Enter your email" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="registerPassword">Password</label>
+        <div class="input-icon-wrapper">
+          <i class="fa fa-lock input-icon"></i>
+          <input type="password" id="registerPassword" placeholder="Create a password" />
+          <button type="button" class="toggle-password" id="toggleRegisterPassword">
+            <i class="fa fa-eye" id="toggleRegisterIcon"></i>
+          </button>
+        </div>
+        <p class="input-hint">Password must be at least 6 characters</p>
+      </div>
+
+      <div class="form-submit">
+        <button type="submit" class="btn-auth">
+          <i class="fa fa-user-plus"></i> Create Account
+        </button>
+      </div>
+
+      <div class="auth-divider">
+        <span>or</span>
+      </div>
+
+      <p class="auth-switch">
+        Already have an account? <a href="login.html">Login here</a>
+      </p>
+
+    </form>
+  </div>
+</section>
+
+<footer class="footer-strip"></footer>
+  <script src="main.js"></script>
+</body>
+</html>
+<!-- 
+Delete all accounts registered -->
+<!-- localStorage.removeItem('nm_users');
+localStorage.removeItem('nm_currentUser');
+location.reload(); -->
